@@ -1,0 +1,72 @@
+[
+  {
+    "id": "mnist_test_0",
+    "label": "0",
+    "source": "mnist_test",
+    "test_index": 3,
+    "filename": "mnist_test_0.png"
+  },
+  {
+    "id": "mnist_test_1",
+    "label": "1",
+    "source": "mnist_test",
+    "test_index": 2,
+    "filename": "mnist_test_1.png"
+  },
+  {
+    "id": "mnist_test_2",
+    "label": "2",
+    "source": "mnist_test",
+    "test_index": 1,
+    "filename": "mnist_test_2.png"
+  },
+  {
+    "id": "mnist_test_3",
+    "label": "3",
+    "source": "mnist_test",
+    "test_index": 18,
+    "filename": "mnist_test_3.png"
+  },
+  {
+    "id": "mnist_test_4",
+    "label": "4",
+    "source": "mnist_test",
+    "test_index": 4,
+    "filename": "mnist_test_4.png"
+  },
+  {
+    "id": "mnist_test_5",
+    "label": "5",
+    "source": "mnist_test",
+    "test_index": 8,
+    "filename": "mnist_test_5.png"
+  },
+  {
+    "id": "mnist_test_6",
+    "label": "6",
+    "source": "mnist_test",
+    "test_index": 11,
+    "filename": "mnist_test_6.png"
+  },
+  {
+    "id": "mnist_test_7",
+    "label": "7",
+    "source": "mnist_test",
+    "test_index": 0,
+    "filename": "mnist_test_7.png"
+  },
+  {
+    "id": "mnist_test_8",
+    "label": "8",
+    "source": "mnist_test",
+    "test_index": 61,
+    "filename": "mnist_test_8.png"
+  },
+  {
+    "id": "mnist_test_9",
+    "label": "9",
+    "source": "mnist_test",
+    "test_index": 7,
+    "filename": "mnist_test_9.png"
+  }
+]

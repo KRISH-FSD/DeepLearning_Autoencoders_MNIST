@@ -1,0 +1,199 @@
+{
+  "model_name": "Auto_digit_encoder.h5",
+  "model_version": "sha256:ed683906df42",
+  "checksum_sha256": "ed683906df42a1d3641cdd2be99b06b20617928532eddced28529389abf1ad95",
+  "dataset": "MNIST Handwritten Digits (60,000 train / 10,000 test, 28x28x1 grayscale)",
+  "training_config": {
+    "optimizer": "Adam",
+    "loss_function": "mean_squared_error",
+    "epochs": 20,
+    "batch_size": 32,
+    "noise_profile": "Gaussian 0.2 * N(0, 1), clipped [0.0, 1.0]",
+    "total_params": 5841
+  },
+  "notebook_test_loss_mse": 0.004247,
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 0.0106,
+      "val_loss": 0.0069
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0064,
+      "val_loss": 0.0059
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0058,
+      "val_loss": 0.0055
+    },
+    {
+      "epoch": 4,
+      "loss": 0.0055,
+      "val_loss": 0.0052
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0052,
+      "val_loss": 0.0051
+    },
+    {
+      "epoch": 6,
+      "loss": 0.0051,
+      "val_loss": 0.005
+    },
+    {
+      "epoch": 7,
+      "loss": 0.0049,
+      "val_loss": 0.0049
+    },
+    {
+      "epoch": 8,
+      "loss": 0.0048,
+      "val_loss": 0.0048
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0047,
+      "val_loss": 0.0046
+    },
+    {
+      "epoch": 10,
+      "loss": 0.0047,
+      "val_loss": 0.0045
+    },
+    {
+      "epoch": 11,
+      "loss": 0.0046,
+      "val_loss": 0.0045
+    },
+    {
+      "epoch": 12,
+      "loss": 0.0046,
+      "val_loss": 0.0044
+    },
+    {
+      "epoch": 13,
+      "loss": 0.0045,
+      "val_loss": 0.0044
+    },
+    {
+      "epoch": 14,
+      "loss": 0.0045,
+      "val_loss": 0.0044
+    },
+    {
+      "epoch": 15,
+      "loss": 0.0045,
+      "val_loss": 0.0043
+    },
+    {
+      "epoch": 16,
+      "loss": 0.0044,
+      "val_loss": 0.0045
+    },
+    {
+      "epoch": 17,
+      "loss": 0.0044,
+      "val_loss": 0.0043
+    },
+    {
+      "epoch": 18,
+      "loss": 0.0044,
+      "val_loss": 0.0048
+    },
+    {
+      "epoch": 19,
+      "loss": 0.0044,
+      "val_loss": 0.0043
+    },
+    {
+      "epoch": 20,
+      "loss": 0.0043,
+      "val_loss": 0.0042
+    }
+  ],
+  "test_benchmark_config": {
+    "subset_size": 500,
+    "source": "mnist_test[:500]",
+    "base_seed": 42
+  },
+  "noise_sweep": [
+    {
+      "intensity": 0.0,
+      "noisy_mse": 0.0,
+      "reconstructed_mse": 0.002668,
+      "noisy_mae": 0.0,
+      "reconstructed_mae": 0.014976,
+      "noisy_psnr": 100.0,
+      "reconstructed_psnr": 26.362,
+      "noisy_ssim": 1.0,
+      "reconstructed_ssim": 0.9689
+    },
+    {
+      "intensity": 0.1,
+      "noisy_mse": 0.005414,
+      "reconstructed_mse": 0.003005,
+      "noisy_mae": 0.04389,
+      "reconstructed_mae": 0.016212,
+      "noisy_psnr": 22.677,
+      "reconstructed_psnr": 25.783,
+      "noisy_ssim": 0.676,
+      "reconstructed_ssim": 0.9638
+    },
+    {
+      "intensity": 0.2,
+      "noisy_mse": 0.021247,
+      "reconstructed_mse": 0.004066,
+      "noisy_mae": 0.086602,
+      "reconstructed_mae": 0.019406,
+      "noisy_psnr": 16.742,
+      "reconstructed_psnr": 24.319,
+      "noisy_ssim": 0.5908,
+      "reconstructed_ssim": 0.9505
+    },
+    {
+      "intensity": 0.3,
+      "noisy_mse": 0.046714,
+      "reconstructed_mse": 0.006992,
+      "noisy_mae": 0.128051,
+      "reconstructed_mae": 0.027426,
+      "noisy_psnr": 13.318,
+      "reconstructed_psnr": 21.816,
+      "noisy_ssim": 0.5074,
+      "reconstructed_ssim": 0.8793
+    },
+    {
+      "intensity": 0.4,
+      "noisy_mse": 0.079435,
+      "reconstructed_mse": 0.014704,
+      "noisy_mae": 0.167287,
+      "reconstructed_mae": 0.046096,
+      "noisy_psnr": 11.012,
+      "reconstructed_psnr": 18.488,
+      "noisy_ssim": 0.4273,
+      "reconstructed_ssim": 0.7159
+    },
+    {
+      "intensity": 0.5,
+      "noisy_mse": 0.115652,
+      "reconstructed_mse": 0.028566,
+      "noisy_mae": 0.204098,
+      "reconstructed_mae": 0.075156,
+      "noisy_psnr": 9.379,
+      "reconstructed_psnr": 15.534,
+      "noisy_ssim": 0.3562,
+      "reconstructed_ssim": 0.5727
+    }
+  ],
+  "unavailable_metrics": [
+    "Full 10,000-sample per-digit breakdown (evaluated on reproducible 500-sample MNIST test subset)",
+    "Original notebook training PSNR/SSIM per epoch (only MSE loss recorded in Autoencoders.ipynb)"
+  ],
+  "limitations": [
+    "Trained exclusively on centered 28x28 white-on-black handwritten MNIST digits.",
+    "Not intended for general photography, color scenes, face restoration, or super-resolution.",
+    "Trained on Gaussian noise (sigma=0.2); non-Gaussian corruptions are experimental stress tests only."
+  ]
+}
